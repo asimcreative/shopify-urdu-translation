@@ -1,0 +1,31 @@
+# Changelog
+
+All notable changes to this project are documented in this file.
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/).
+
+## 1.0.0 - 2026-12-16
+
+### Added
+
+- `locales/ur.json`: Urdu storefront locale covering all 387 strings of
+  Dawn 16.2.0, with Urdu plural forms (`one`, `other`) for all 12 plural
+  groups.
+- `source/dawn-keys.json`: Dawn's key structure (keys, placeholders, HTML tags
+  and plural groups, without the English text) and `scripts/build-manifest.mjs`
+  to rebuild it.
+- `scripts/check.mjs`: checks keys, placeholders, HTML, plural forms, Urdu
+  letters, digits, untranslated text and punctuation; compares against any
+  theme's `en.default.json` with `--source` and exports missing keys with
+  `--missing-out`.
+- `scripts/fetch-dawn.mjs` and `npm run check:upstream` to compare with the
+  latest Dawn release.
+- `extras/assets/ur-rtl.css` and `extras/snippets/urdu-rtl.liquid`: right-to-left
+  layout, Urdu fonts, letter spacing and line height fixes, scoped to the Urdu
+  storefront.
+- Docs: install and RTL guide (`docs/rtl.md`), style guide and glossary
+  (`docs/glossary.md`).
+- Live preview page with a right-to-left storefront mock, an in-browser checker
+  and a searchable list of every string.
+- Tests for the checker, the Urdu script rules, the CLI, the locale file, the
+  RTL extras and the preview page (`npm test`).
