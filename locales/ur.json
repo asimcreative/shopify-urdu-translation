@@ -1,0 +1,107 @@
+{
+  "general": {
+    "password_page": {
+      "login_form_heading": "پاس ورڈ کے ذریعے اسٹور میں داخل ہوں:",
+      "login_password_button": "پاس ورڈ سے داخل ہوں",
+      "login_form_password_label": "پاس ورڈ",
+      "login_form_password_placeholder": "آپ کا پاس ورڈ",
+      "login_form_error": "پاس ورڈ غلط ہے!",
+      "login_form_submit": "داخل ہوں",
+      "admin_link_html": "کیا آپ اس اسٹور کے مالک ہیں؟ <a href=\"/admin\" class=\"link underlined-link\">یہاں لاگ ان کریں</a>",
+      "powered_by_shopify_html": "یہ اسٹور {{ shopify }} پر چلے گا"
+    },
+    "social": {
+      "alt_text": {
+        "share_on_facebook": "فیس بک پر شیئر کریں",
+        "share_on_twitter": "X پر شیئر کریں",
+        "share_on_pinterest": "پنٹرسٹ پر پن کریں"
+      },
+      "links": {
+        "twitter": "X (ٹوئٹر)",
+        "facebook": "فیس بک",
+        "pinterest": "پنٹرسٹ",
+        "instagram": "انسٹاگرام",
+        "tumblr": "ٹمبلر",
+        "snapchat": "اسنیپ چیٹ",
+        "youtube": "یوٹیوب",
+        "vimeo": "ویمیو",
+        "tiktok": "ٹک ٹاک"
+      }
+    },
+    "continue_shopping": "خریداری جاری رکھیں",
+    "pagination": {
+      "label": "صفحہ بندی",
+      "page": "صفحہ {{ number }}",
+      "next": "اگلا صفحہ",
+      "previous": "پچھلا صفحہ"
+    },
+    "search": {
+      "search": "تلاش کریں",
+      "reset": "تلاش کا متن صاف کریں"
+    },
+    "cart": {
+      "view": "کارٹ دیکھیں ({{ count }})",
+      "view_empty_cart": "کارٹ دیکھیں",
+      "item_added": "آئٹم آپ کی کارٹ میں شامل ہو گیا"
+    },
+    "share": {
+      "close": "شیئر بند کریں",
+      "copy_to_clipboard": "لنک کاپی کریں",
+      "share_url": "لنک",
+      "success_message": "لنک کاپی ہو گیا"
+    },
+    "slider": {
+      "of": "از",
+      "next_slide": "اگلی سلائیڈ",
+      "previous_slide": "پچھلی سلائیڈ",
+      "name": "سلائیڈر"
+    }
+  },
+  "newsletter": {
+    "label": "ای میل",
+    "success": "سبسکرائب کرنے کا شکریہ",
+    "button_label": "سبسکرائب کریں"
+  },
+  "accessibility": {
+    "skip_to_text": "مواد پر جائیں",
+    "skip_to_product_info": "پروڈکٹ کی معلومات پر جائیں",
+    "close": "بند کریں",
+    "unit_price_separator": "فی",
+    "vendor": "فروخت کنندہ:",
+    "error": "خرابی",
+    "refresh_page": "انتخاب کرنے پر پورا صفحہ دوبارہ لوڈ ہو گا۔",
+    "link_messages": {
+      "new_window": "نئی ونڈو میں کھلتا ہے۔",
+      "external": "بیرونی ویب سائٹ کھولتا ہے۔"
+    },
+    "loading": "لوڈ ہو رہا ہے...",
+    "total_reviews": "کل جائزے",
+    "star_reviews_info": "{{ rating_max }} میں سے {{ rating_value }} ستارے",
+    "collapsible_content_title": "کھلنے اور بند ہونے والا مواد",
+    "complementary_products": "ساتھ میں خریدی جانے والی پروڈکٹس"
+  },
+  "blogs": {
+    "article": {
+      "blog": "بلاگ",
+      "read_more_title": "مزید پڑھیں: {{ title }}",
+      "comments": {
+        "one": "{{ count }} تبصرہ",
+        "other": "{{ count }} تبصرے"
+      },
+      "moderated": "براہِ کرم نوٹ کریں کہ تبصرے منظوری کے بعد ہی شائع کیے جاتے ہیں۔",
+      "comment_form_title": "اپنا تبصرہ لکھیں",
+      "name": "نام",
+      "email": "ای میل",
+      "message": "تبصرہ",
+      "post": "تبصرہ شائع کریں",
+      "back_to_blog": "بلاگ پر واپس جائیں",
+      "share": "یہ مضمون شیئر کریں",
+      "success": "آپ کا تبصرہ کامیابی سے شائع ہو گیا! شکریہ!",
+      "success_moderated": "آپ کا تبصرہ کامیابی سے بھیج دیا گیا۔ ہمارے بلاگ پر تبصرے منظوری کے بعد شائع ہوتے ہیں، اس لیے یہ تھوڑی دیر میں نظر آئے گا۔"
+    }
+  },
+  "onboarding": {
+    "product_title": "پروڈکٹ کے عنوان کی مثال",
+    "collection_title": "آپ کے کلیکشن کا نام"
+  }
+}
