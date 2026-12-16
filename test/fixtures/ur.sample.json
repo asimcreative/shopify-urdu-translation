@@ -1,0 +1,14 @@
+{
+  "general": {
+    "search": "تلاش کریں",
+    "page": "صفحہ {{ number }}",
+    "login_html": "جلدی چیک آؤٹ کے لیے <a href=\"{{ link }}\" class=\"link\">لاگ ان کریں</a>۔"
+  },
+  "cart": {
+    "count": {
+      "one": "{{ count }} آئٹم",
+      "other": "{{ count }} آئٹمز"
+    },
+    "empty": "آپ کی کارٹ خالی ہے"
+  }
+}

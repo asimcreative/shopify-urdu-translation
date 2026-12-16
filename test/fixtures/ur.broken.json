@@ -1,0 +1,13 @@
+{
+  "general": {
+    "search": "Search",
+    "page": "صفحہ {{ نمبر }}",
+    "login_html": "جلدی چیک آؤٹ کے لیے لاگ ان کریں۔",
+    "typo": "اضافی"
+  },
+  "cart": {
+    "count": {
+      "other": "{{ count }} آئٹمز"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "general": {
+    "search": "Search",
+    "page": "Page {{ number }}",
+    "login_html": "<a href=\"{{ link }}\" class=\"link\">Log in</a> to check out faster."
+  },
+  "cart": {
+    "count": {
+      "one": "{{ count }} item",
+      "other": "{{ count }} items"
+    },
+    "empty": "Your cart is empty"
+  }
+}
