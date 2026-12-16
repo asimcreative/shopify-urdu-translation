@@ -103,5 +103,171 @@
   "onboarding": {
     "product_title": "پروڈکٹ کے عنوان کی مثال",
     "collection_title": "آپ کے کلیکشن کا نام"
+  },
+  "products": {
+    "product": {
+      "add_to_cart": "کارٹ میں شامل کریں",
+      "choose_options": "آپشنز منتخب کریں",
+      "choose_product_options": "{{ product_name }} کے آپشنز منتخب کریں",
+      "description": "تفصیل",
+      "inventory_in_stock": "اسٹاک میں موجود",
+      "inventory_in_stock_show_count": "{{ quantity }} اسٹاک میں موجود",
+      "inventory_low_stock": "اسٹاک کم ہے",
+      "inventory_low_stock_show_count": "اسٹاک کم ہے: صرف {{ quantity }} باقی",
+      "inventory_out_of_stock": "اسٹاک ختم",
+      "inventory_out_of_stock_continue_selling": "اسٹاک میں موجود",
+      "sku": "SKU",
+      "on_sale": "سیل",
+      "product_variants": "پروڈکٹ کی اقسام",
+      "media": {
+        "gallery_viewer": "گیلری ویور",
+        "load_image": "گیلری ویو میں تصویر {{ index }} لوڈ کریں",
+        "load_model": "گیلری ویو میں 3D ماڈل {{ index }} لوڈ کریں",
+        "load_video": "گیلری ویو میں ویڈیو {{ index }} چلائیں",
+        "image_available": "تصویر {{ index }} اب گیلری ویو میں دستیاب ہے",
+        "open_media": "میڈیا {{ index }} پاپ اپ میں کھولیں",
+        "play_model": "3D ویور چلائیں",
+        "play_video": "ویڈیو چلائیں"
+      },
+      "nested_label": "{{ parent_title }} کے لیے {{ title }}",
+      "quantity": {
+        "label": "تعداد",
+        "input_label": "{{ product }} کی تعداد",
+        "increase": "{{ product }} کی تعداد بڑھائیں",
+        "decrease": "{{ product }} کی تعداد کم کریں",
+        "minimum_of": "کم از کم {{ quantity }}",
+        "maximum_of": "زیادہ سے زیادہ {{ quantity }}",
+        "multiples_of": "{{ quantity }} کے حساب سے",
+        "min_of": "کم از کم {{ quantity }}",
+        "max_of": "زیادہ سے زیادہ {{ quantity }}",
+        "in_cart_html": "<span class=\"quantity-cart\">{{ quantity }}</span> کارٹ میں",
+        "in_cart_aria_label": "تعداد ({{ quantity }} کارٹ میں)",
+        "note": "تعداد کے اصول دیکھیں"
+      },
+      "volume_pricing": {
+        "title": "زیادہ مقدار پر قیمت",
+        "note": "زیادہ مقدار پر خصوصی قیمت دستیاب ہے",
+        "minimum": "{{ quantity }}+",
+        "price_at_each_html": "{{ price }} فی عدد",
+        "price_range": "{{ minimum }} - {{ maximum }}"
+      },
+      "pickup_availability": {
+        "view_store_info": "اسٹور کی معلومات دیکھیں",
+        "check_other_stores": "دوسرے اسٹورز پر دستیابی دیکھیں",
+        "pick_up_available": "پک اپ دستیاب ہے",
+        "pick_up_available_at_html": "<span class=\"color-foreground\">{{ location_name }}</span> پر پک اپ دستیاب ہے",
+        "pick_up_unavailable_at_html": "<span class=\"color-foreground\">{{ location_name }}</span> پر فی الحال پک اپ دستیاب نہیں",
+        "unavailable": "پک اپ کی دستیابی لوڈ نہیں ہو سکی",
+        "refresh": "دوبارہ لوڈ کریں",
+        "in_stock_at_html": "<span class=\"color-foreground\">{{ location_name }}</span> پر اسٹاک میں موجود",
+        "in_stock_in_store": "اسٹور میں دستیاب",
+        "in_store_only": "یہ پروڈکٹ اسٹور پر آ کر خریدیں۔ یہاں پک اپ کی سہولت نہیں ہے۔",
+        "also_sold_in_store": "اسٹور پر بھی دستیاب ہے — آپ یہاں آ کر بھی خرید سکتے ہیں"
+      },
+      "price": {
+        "from_price_html": "{{ price }} سے شروع",
+        "regular_price": "اصل قیمت",
+        "sale_price": "سیل قیمت",
+        "unit_price": "فی یونٹ قیمت"
+      },
+      "share": "یہ پروڈکٹ شیئر کریں",
+      "sold_out": "فروخت ہو چکا",
+      "unavailable": "دستیاب نہیں",
+      "vendor": "فروخت کنندہ",
+      "value_unavailable": "{{ option_value }} - دستیاب نہیں",
+      "variant_sold_out_or_unavailable": "یہ قسم فروخت ہو چکی ہے یا دستیاب نہیں",
+      "video_exit_message": "{{ title }} اسی ونڈو میں فل اسکرین ویڈیو کھولتا ہے۔",
+      "view_full_details": "مکمل تفصیلات دیکھیں",
+      "xr_button": "اپنی جگہ میں دیکھیں",
+      "xr_button_label": "اپنی جگہ میں دیکھیں، آئٹم آگمینٹڈ رئیلٹی ونڈو میں کھلتا ہے",
+      "taxes_included": "ٹیکس شامل ہے۔",
+      "duties_included": "ڈیوٹی شامل ہے۔",
+      "duties_and_taxes_included": "ڈیوٹی اور ٹیکس شامل ہیں۔",
+      "shipping_policy_html": "<a href=\"{{ link }}\">شپنگ</a> کا حساب چیک آؤٹ پر ہو گا۔"
+    },
+    "modal": {
+      "label": "میڈیا گیلری"
+    },
+    "facets": {
+      "filter_and_operator_subtitle": "سب شرائط پوری ہوں",
+      "apply": "لاگو کریں",
+      "clear": "صاف کریں",
+      "clear_all": "سب ہٹائیں",
+      "from": "سے",
+      "filter_and_sort": "فلٹر اور ترتیب",
+      "filter_by_label": "فلٹر:",
+      "filter_button": "فلٹر",
+      "filters_selected": {
+        "one": "{{ count }} منتخب",
+        "other": "{{ count }} منتخب"
+      },
+      "filter_selected_accessibility": "{{ type }} ({{ count }} فلٹر منتخب)",
+      "show_more": "مزید دکھائیں",
+      "show_less": "کم دکھائیں",
+      "max_price": "سب سے زیادہ قیمت {{ price }} ہے",
+      "product_count": {
+        "one": "{{ count }} میں سے {{ product_count }} پروڈکٹ",
+        "other": "{{ count }} میں سے {{ product_count }} پروڈکٹس"
+      },
+      "product_count_simple": {
+        "one": "{{ count }} پروڈکٹ",
+        "other": "{{ count }} پروڈکٹس"
+      },
+      "reset": "ری سیٹ کریں",
+      "sort_button": "ترتیب",
+      "sort_by_label": "ترتیب دیں:",
+      "to": "تک",
+      "clear_filter": "فلٹر ہٹائیں"
+    }
+  },
+  "templates": {
+    "404": {
+      "title": "صفحہ نہیں ملا",
+      "subtext": "404"
+    },
+    "search": {
+      "no_results": "“{{ terms }}” کے لیے کوئی نتیجہ نہیں ملا۔ ہجے چیک کریں یا کوئی دوسرا لفظ یا جملہ آزمائیں۔",
+      "page": "صفحہ",
+      "products": "پروڈکٹس",
+      "results_pages_with_count": {
+        "one": "{{ count }} صفحہ",
+        "other": "{{ count }} صفحات"
+      },
+      "results_suggestions_with_count": {
+        "one": "{{ count }} تجویز",
+        "other": "{{ count }} تجاویز"
+      },
+      "results_products_with_count": {
+        "one": "{{ count }} پروڈکٹ",
+        "other": "{{ count }} پروڈکٹس"
+      },
+      "results_with_count": {
+        "one": "{{ count }} نتیجہ",
+        "other": "{{ count }} نتائج"
+      },
+      "results_with_count_and_term": {
+        "one": "“{{ terms }}” کے لیے {{ count }} نتیجہ ملا",
+        "other": "“{{ terms }}” کے لیے {{ count }} نتائج ملے"
+      },
+      "title": "تلاش کے نتائج",
+      "search_for": "“{{ terms }}” تلاش کریں",
+      "suggestions": "تجاویز",
+      "pages": "صفحات"
+    },
+    "cart": {
+      "cart": "کارٹ"
+    },
+    "contact": {
+      "form": {
+        "title": "رابطہ فارم",
+        "name": "نام",
+        "email": "ای میل",
+        "phone": "فون نمبر",
+        "comment": "پیغام",
+        "send": "بھیجیں",
+        "post_success": "ہم سے رابطہ کرنے کا شکریہ۔ ہم جلد از جلد آپ سے رابطہ کریں گے۔",
+        "error_heading": "براہِ کرم درج ذیل کو درست کریں:"
+      }
+    }
   }
 }
