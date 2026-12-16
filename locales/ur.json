@@ -226,7 +226,7 @@
       "subtext": "404"
     },
     "search": {
-      "no_results": "“{{ terms }}” کے لیے کوئی نتیجہ نہیں ملا۔ ہجے چیک کریں یا کوئی دوسرا لفظ یا جملہ آزمائیں۔",
+      "no_results": "\"{{ terms }}\" کے لیے کوئی نتیجہ نہیں ملا۔ ہجے چیک کریں یا کوئی دوسرا لفظ یا جملہ آزمائیں۔",
       "page": "صفحہ",
       "products": "پروڈکٹس",
       "results_pages_with_count": {
@@ -246,11 +246,11 @@
         "other": "{{ count }} نتائج"
       },
       "results_with_count_and_term": {
-        "one": "“{{ terms }}” کے لیے {{ count }} نتیجہ ملا",
-        "other": "“{{ terms }}” کے لیے {{ count }} نتائج ملے"
+        "one": "\"{{ terms }}\" کے لیے {{ count }} نتیجہ ملا",
+        "other": "\"{{ terms }}\" کے لیے {{ count }} نتائج ملے"
       },
       "title": "تلاش کے نتائج",
-      "search_for": "“{{ terms }}” تلاش کریں",
+      "search_for": "\"{{ terms }}\" تلاش کریں",
       "suggestions": "تجاویز",
       "pages": "صفحات"
     },

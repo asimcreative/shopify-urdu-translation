@@ -34,6 +34,7 @@ storefront reads as one voice.
 | ۔ (U+06D4) | `.` | Urdu full stop. |
 | ؟ (U+061F) | `?` | Urdu question mark. |
 | ، (U+060C) | `,` | Urdu comma. |
+| Straight quotes `"..."` | Curly quotes `“...”` | Curly quotes look reversed in a right-to-left line; straight quotes look the same both ways. Used around the search term. |
 | 0-9 | ۰-۹ or ٠-٩ | Shopify prints prices, counts and dates in placeholders with Western digits, so typed numbers use them too. |
 
 `npm test` and `npm run check` report every one of these.
