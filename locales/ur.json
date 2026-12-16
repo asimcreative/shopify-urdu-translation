@@ -269,5 +269,125 @@
         "error_heading": "براہِ کرم درج ذیل کو درست کریں:"
       }
     }
+  },
+  "sections": {
+    "announcements": {
+      "previous_announcement": "پچھلا اعلان",
+      "next_announcement": "اگلا اعلان",
+      "carousel": "کیروسل",
+      "announcement": "اعلان",
+      "announcement_bar": "اعلانات کی پٹی"
+    },
+    "header": {
+      "announcement": "اعلان",
+      "menu": "مینو",
+      "cart_count": {
+        "one": "{{ count }} آئٹم",
+        "other": "{{ count }} آئٹمز"
+      }
+    },
+    "cart": {
+      "title": "آپ کی کارٹ",
+      "caption": "کارٹ کے آئٹمز",
+      "remove_title": "{{ title }} ہٹائیں",
+      "estimated_total": "اندازاً کل رقم",
+      "new_estimated_total": "نئی اندازاً کل رقم",
+      "note": "آرڈر کے لیے خصوصی ہدایات",
+      "checkout": "چیک آؤٹ کریں",
+      "empty": "آپ کی کارٹ خالی ہے",
+      "product_disclosure": "پروڈکٹ کی اضافی معلومات",
+      "product_disclosures": "پروڈکٹس کی اضافی معلومات",
+      "cart_error": "کارٹ اپ ڈیٹ کرتے وقت خرابی پیش آئی۔ براہِ کرم دوبارہ کوشش کریں۔",
+      "cart_quantity_error_html": "آپ اس آئٹم کی صرف {{ quantity }} تعداد اپنی کارٹ میں شامل کر سکتے ہیں۔",
+      "duties_and_taxes_included_shipping_at_checkout_with_policy_html": "ڈیوٹی اور ٹیکس شامل ہیں۔ ڈسکاؤنٹ اور <a href=\"{{ link }}\">شپنگ</a> کا حساب چیک آؤٹ پر ہو گا۔",
+      "duties_and_taxes_included_shipping_at_checkout_without_policy": "ڈیوٹی اور ٹیکس شامل ہیں۔ ڈسکاؤنٹ اور شپنگ کا حساب چیک آؤٹ پر ہو گا۔",
+      "taxes_included_shipping_at_checkout_with_policy_html": "ٹیکس شامل ہے۔ ڈسکاؤنٹ اور <a href=\"{{ link }}\">شپنگ</a> کا حساب چیک آؤٹ پر ہو گا۔",
+      "taxes_included_shipping_at_checkout_without_policy": "ٹیکس شامل ہے۔ ڈسکاؤنٹ اور شپنگ کا حساب چیک آؤٹ پر ہو گا۔",
+      "duties_included_taxes_at_checkout_shipping_at_checkout_with_policy_html": "ڈیوٹی شامل ہے۔ ٹیکس، ڈسکاؤنٹ اور <a href=\"{{ link }}\">شپنگ</a> کا حساب چیک آؤٹ پر ہو گا۔",
+      "duties_included_taxes_at_checkout_shipping_at_checkout_without_policy": "ڈیوٹی شامل ہے۔ ٹیکس، ڈسکاؤنٹ اور شپنگ کا حساب چیک آؤٹ پر ہو گا۔",
+      "taxes_at_checkout_shipping_at_checkout_with_policy_html": "ٹیکس، ڈسکاؤنٹ اور <a href=\"{{ link }}\">شپنگ</a> کا حساب چیک آؤٹ پر ہو گا۔",
+      "taxes_at_checkout_shipping_at_checkout_without_policy": "ٹیکس، ڈسکاؤنٹ اور شپنگ کا حساب چیک آؤٹ پر ہو گا۔",
+      "headings": {
+        "product": "پروڈکٹ",
+        "price": "قیمت",
+        "total": "کل",
+        "quantity": "تعداد",
+        "image": "پروڈکٹ کی تصویر"
+      },
+      "update": "اپ ڈیٹ کریں",
+      "login": {
+        "title": "کیا آپ کا اکاؤنٹ ہے؟",
+        "paragraph_html": "جلدی چیک آؤٹ کے لیے <a href=\"{{ link }}\" class=\"link underlined-link\">لاگ ان کریں</a>۔"
+      }
+    },
+    "footer": {
+      "payment": "ادائیگی کے طریقے"
+    },
+    "featured_blog": {
+      "view_all": "سب دیکھیں",
+      "onboarding_title": "بلاگ پوسٹ",
+      "onboarding_content": "اپنے کسٹمرز کو اپنی بلاگ پوسٹ کا خلاصہ دکھائیں"
+    },
+    "featured_collection": {
+      "view_all": "سب دیکھیں",
+      "view_all_label": "{{ collection_name }} کلیکشن کی تمام پروڈکٹس دیکھیں"
+    },
+    "collection_list": {
+      "view_all": "سب دیکھیں"
+    },
+    "collection_template": {
+      "empty": "کوئی پروڈکٹ نہیں ملی",
+      "title": "کلیکشن",
+      "use_fewer_filters_html": "کم فلٹر استعمال کریں یا <a class=\"{{ class }}\" href=\"{{ link }}\">سب ہٹا دیں</a>"
+    },
+    "video": {
+      "load_video": "ویڈیو لوڈ کریں: {{ description }}"
+    },
+    "slideshow": {
+      "load_slide": "سلائیڈ لوڈ کریں",
+      "previous_slideshow": "پچھلی سلائیڈ",
+      "next_slideshow": "اگلی سلائیڈ",
+      "pause_slideshow": "سلائیڈ شو روکیں",
+      "play_slideshow": "سلائیڈ شو چلائیں",
+      "carousel": "کیروسل",
+      "slide": "سلائیڈ"
+    },
+    "page": {
+      "title": "صفحے کا عنوان"
+    },
+    "quick_order_list": {
+      "product_total": "پروڈکٹ کا سب ٹوٹل",
+      "view_cart": "کارٹ دیکھیں",
+      "each": "{{ money }} فی عدد",
+      "product": "پروڈکٹ",
+      "variant": "قسم",
+      "variant_total": "قسم کا کل",
+      "items_added": {
+        "one": "{{ quantity }} آئٹم شامل کیا گیا",
+        "other": "{{ quantity }} آئٹمز شامل کیے گئے"
+      },
+      "items_removed": {
+        "one": "{{ quantity }} آئٹم ہٹایا گیا",
+        "other": "{{ quantity }} آئٹمز ہٹائے گئے"
+      },
+      "product_variants": "پروڈکٹ کی اقسام",
+      "total_items": "کل آئٹمز",
+      "remove_all_single_item_confirmation": "کیا اپنی کارٹ سے 1 آئٹم ہٹانا چاہتے ہیں؟",
+      "remove_all_items_confirmation": "کیا اپنی کارٹ سے تمام {{ quantity }} آئٹمز ہٹانا چاہتے ہیں؟",
+      "remove_all": "سب ہٹائیں",
+      "cancel": "منسوخ کریں",
+      "min_error": "اس آئٹم کی کم از کم تعداد {{ min }} ہے",
+      "max_error": "اس آئٹم کی زیادہ سے زیادہ تعداد {{ max }} ہے",
+      "step_error": "آپ یہ آئٹم صرف {{ step }} کے حساب سے شامل کر سکتے ہیں"
+    }
+  },
+  "localization": {
+    "country_label": "ملک/علاقہ",
+    "language_label": "زبان",
+    "update_language": "زبان تبدیل کریں",
+    "update_country": "ملک/علاقہ تبدیل کریں",
+    "search": "تلاش کریں",
+    "popular_countries_regions": "مقبول ممالک/علاقے",
+    "country_results_count": "{{ count }} ممالک/علاقے ملے"
   }
 }
