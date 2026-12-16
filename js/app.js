@@ -189,10 +189,11 @@ function runCheck() {
   const summary = `${translated}/${expected} strings, ${result.errors.length} error(s), ${result.warnings.length} warning(s)`;
   report.append(line(summary, result.errors.length ? 'bad' : 'ok'));
 
+  // Mistakes in translated strings first; "missing" is usually just a partial file.
   const problems = [
     ...result.errors.map((p) => ({ ...p, level: 'error' })),
     ...result.warnings.map((p) => ({ ...p, level: 'warning' })),
-  ];
+  ].sort((a, b) => (a.code === 'missing') - (b.code === 'missing'));
   if (!problems.length) return;
   const list = document.createElement('ul');
   list.className = 'problems';
