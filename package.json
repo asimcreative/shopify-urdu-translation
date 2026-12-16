@@ -1,0 +1,37 @@
+{
+  "name": "shopify-urdu-translation",
+  "version": "1.0.0",
+  "description": "Urdu (ur) storefront translation for Shopify Dawn and Dawn-based Online Store 2.0 themes, with a checker that keeps keys, placeholders and plural forms in sync with the English source.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "check": "node scripts/check.mjs",
+    "fetch:dawn": "node scripts/fetch-dawn.mjs",
+    "check:upstream": "node scripts/fetch-dawn.mjs && node scripts/check.mjs --source .cache/en.default.json",
+    "manifest": "node scripts/build-manifest.mjs"
+  },
+  "keywords": [
+    "shopify",
+    "shopify-theme",
+    "dawn",
+    "urdu",
+    "translation",
+    "locale",
+    "rtl",
+    "pakistan"
+  ],
+  "author": "Muhammad Asim Saleem (https://www.asimsaleem.dev)",
+  "license": "MIT",
+  "homepage": "https://asimcreative.github.io/shopify-urdu-translation/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/asimcreative/shopify-urdu-translation.git"
+  },
+  "bugs": {
+    "url": "https://github.com/asimcreative/shopify-urdu-translation/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
