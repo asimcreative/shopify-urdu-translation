@@ -389,5 +389,147 @@
     "search": "تلاش کریں",
     "popular_countries_regions": "مقبول ممالک/علاقے",
     "country_results_count": "{{ count }} ممالک/علاقے ملے"
+  },
+  "customer": {
+    "account": {
+      "title": "اکاؤنٹ",
+      "details": "اکاؤنٹ کی تفصیلات",
+      "view_addresses": "پتے دیکھیں",
+      "return": "اکاؤنٹ کی تفصیلات پر واپس جائیں"
+    },
+    "activate_account": {
+      "title": "اکاؤنٹ فعال کریں",
+      "subtext": "اپنا اکاؤنٹ فعال کرنے کے لیے پاس ورڈ بنائیں۔",
+      "password": "پاس ورڈ",
+      "password_confirm": "پاس ورڈ کی تصدیق کریں",
+      "submit": "اکاؤنٹ فعال کریں",
+      "cancel": "دعوت مسترد کریں"
+    },
+    "addresses": {
+      "title": "پتے",
+      "default": "بنیادی",
+      "add_new": "نیا پتہ شامل کریں",
+      "edit_address": "پتہ تبدیل کریں",
+      "first_name": "پہلا نام",
+      "last_name": "آخری نام",
+      "company": "کمپنی",
+      "address1": "پتہ 1",
+      "address2": "پتہ 2",
+      "city": "شہر",
+      "country": "ملک/علاقہ",
+      "province": "صوبہ",
+      "zip": "پوسٹل/زپ کوڈ",
+      "phone": "فون",
+      "set_default": "اسے بنیادی پتہ بنائیں",
+      "add": "پتہ شامل کریں",
+      "update": "پتہ اپ ڈیٹ کریں",
+      "cancel": "منسوخ کریں",
+      "edit": "ترمیم کریں",
+      "delete": "حذف کریں",
+      "delete_confirm": "کیا آپ واقعی یہ پتہ حذف کرنا چاہتے ہیں؟"
+    },
+    "log_in": "لاگ ان کریں",
+    "log_out": "لاگ آؤٹ کریں",
+    "login_page": {
+      "cancel": "منسوخ کریں",
+      "create_account": "اکاؤنٹ بنائیں",
+      "email": "ای میل",
+      "forgot_password": "پاس ورڈ بھول گئے؟",
+      "guest_continue": "جاری رکھیں",
+      "guest_title": "مہمان کے طور پر جاری رکھیں",
+      "password": "پاس ورڈ",
+      "title": "لاگ ان",
+      "sign_in": "سائن ان کریں",
+      "submit": "جمع کرائیں",
+      "alternate_provider_separator": "یا"
+    },
+    "order": {
+      "title": "آرڈر {{ name }}",
+      "date_html": "{{ date }} کو دیا گیا",
+      "cancelled_html": "آرڈر {{ date }} کو منسوخ ہوا",
+      "cancelled_reason": "وجہ: {{ reason }}",
+      "billing_address": "بلنگ کا پتہ",
+      "payment_status": "ادائیگی کی صورتحال",
+      "shipping_address": "شپنگ کا پتہ",
+      "fulfillment_status": "ترسیل کی صورتحال",
+      "discount": "ڈسکاؤنٹ",
+      "shipping": "شپنگ",
+      "tax": "ٹیکس",
+      "product": "پروڈکٹ",
+      "sku": "SKU",
+      "price": "قیمت",
+      "quantity": "تعداد",
+      "total": "کل",
+      "total_refunded": "واپس کی گئی رقم",
+      "fulfilled_at_html": "{{ date }} کو روانہ کیا گیا",
+      "track_shipment": "شپمنٹ ٹریک کریں",
+      "tracking_url": "ٹریکنگ لنک",
+      "tracking_company": "کورئیر کمپنی",
+      "tracking_number": "ٹریکنگ نمبر",
+      "subtotal": "سب ٹوٹل",
+      "total_duties": "ڈیوٹیز"
+    },
+    "orders": {
+      "title": "آرڈرز کی تاریخ",
+      "order_number": "آرڈر",
+      "order_number_link": "آرڈر نمبر {{ number }}",
+      "date": "تاریخ",
+      "payment_status": "ادائیگی کی صورتحال",
+      "fulfillment_status": "ترسیل کی صورتحال",
+      "total": "کل",
+      "none": "آپ نے ابھی تک کوئی آرڈر نہیں دیا۔"
+    },
+    "recover_password": {
+      "title": "اپنا پاس ورڈ ری سیٹ کریں",
+      "subtext": "ہم آپ کو پاس ورڈ ری سیٹ کرنے کے لیے ای میل بھیجیں گے",
+      "success": "ہم نے آپ کو پاس ورڈ تبدیل کرنے کے لنک کے ساتھ ای میل بھیج دی ہے۔"
+    },
+    "register": {
+      "title": "اکاؤنٹ بنائیں",
+      "first_name": "پہلا نام",
+      "last_name": "آخری نام",
+      "email": "ای میل",
+      "password": "پاس ورڈ",
+      "submit": "اکاؤنٹ بنائیں"
+    },
+    "reset_password": {
+      "title": "اکاؤنٹ کا پاس ورڈ ری سیٹ کریں",
+      "subtext": "نیا پاس ورڈ درج کریں",
+      "password": "پاس ورڈ",
+      "password_confirm": "پاس ورڈ کی تصدیق کریں",
+      "submit": "پاس ورڈ ری سیٹ کریں"
+    }
+  },
+  "gift_cards": {
+    "issued": {
+      "how_to_use_gift_card": "گفٹ کارڈ کا کوڈ آن لائن استعمال کریں یا اسٹور پر QR کوڈ دکھائیں",
+      "title": "{{ shop }} کے لیے آپ کا {{ value }} کا گفٹ کارڈ بیلنس یہ ہے!",
+      "subtext": "آپ کا گفٹ کارڈ",
+      "gift_card_code": "گفٹ کارڈ کوڈ",
+      "shop_link": "آن لائن اسٹور پر جائیں",
+      "add_to_apple_wallet": "Apple Wallet میں شامل کریں",
+      "qr_image_alt": "QR کوڈ — گفٹ کارڈ استعمال کرنے کے لیے اسکین کریں",
+      "copy_code": "گفٹ کارڈ کوڈ کاپی کریں",
+      "expiration_date": "میعاد {{ expires_on }} کو ختم ہو گی",
+      "copy_code_success": "کوڈ کامیابی سے کاپی ہو گیا",
+      "expired": "میعاد ختم"
+    }
+  },
+  "recipient": {
+    "form": {
+      "checkbox": "اسے تحفے کے طور پر بھیجیں",
+      "expanded": "گفٹ کارڈ وصول کنندہ کا فارم کھل گیا",
+      "collapsed": "گفٹ کارڈ وصول کنندہ کا فارم بند ہو گیا",
+      "email_label": "وصول کنندہ کا ای میل",
+      "email_label_optional_for_no_js_behavior": "وصول کنندہ کا ای میل (اختیاری)",
+      "email": "ای میل",
+      "name_label": "وصول کنندہ کا نام (اختیاری)",
+      "name": "نام",
+      "message_label": "پیغام (اختیاری)",
+      "message": "پیغام",
+      "max_characters": "زیادہ سے زیادہ {{ max_chars }} حروف",
+      "send_on": "YYYY-MM-DD",
+      "send_on_label": "بھیجنے کی تاریخ (اختیاری)"
+    }
   }
 }
