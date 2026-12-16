@@ -1,0 +1,4 @@
+{
+  "note": "Words that may stay in Latin letters in locales/ur.json: brand and product names, standard codes and the date format hint. Matching is case sensitive.",
+  "words": ["SKU", "X", "3D", "QR", "Apple", "Wallet", "YYYY", "MM", "DD"]
+}
