@@ -1,0 +1,71 @@
+/*
+ * ur-rtl.css: right-to-left and Urdu typography fixes for Dawn and
+ * Dawn-based themes. Loaded only for the Urdu storefront by
+ * snippets/urdu-rtl.liquid. See docs/rtl.md.
+ *
+ * Every rule is scoped to html[lang="ur"], so other languages are untouched.
+ */
+
+/* 1. Fonts. Dawn sets these variables on :root; html[lang="ur"] wins. The
+      first fonts only apply if you upload them (see docs/rtl.md); the rest
+      are common system fonts with Urdu glyphs. */
+html[lang="ur"] {
+  --ur-font-text: "Noto Naskh Arabic", "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Urdu Typesetting",
+    "Segoe UI", Tahoma, "Geeza Pro", sans-serif;
+  --ur-font-heading: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Urdu Typesetting", var(--ur-font-text);
+  --font-body-family: var(--ur-font-text);
+  --font-heading-family: var(--ur-font-heading);
+}
+
+/* 2. Letter spacing breaks the joins between Urdu letters. Dawn adds it to
+      body text, headings, buttons and labels, so reset it everywhere. */
+html[lang="ur"] body,
+html[lang="ur"] body * {
+  letter-spacing: normal !important;
+}
+
+/* 3. Nastaliq is tall: give lines more room so dots and descenders do not
+      collide or get clipped. */
+html[lang="ur"] body {
+  line-height: 1.9;
+}
+
+html[lang="ur"] :is(h1, h2, h3, h4, h5, h6, .h0, .h1, .h2, .h3, .h4, .h5) {
+  line-height: 1.7;
+}
+
+html[lang="ur"] :is(.button, .shopify-payment-button__button, .field__input, .select__select, .badge) {
+  line-height: 1.6;
+}
+
+html[lang="ur"] :is(.field__input, .select__select, .customer .field input) {
+  padding-top: 0.6rem;
+}
+
+/* 4. Dawn's sliders calculate positions with scrollLeft, which is negative in
+      right-to-left containers. Keep the scrolling track left-to-right so the
+      buttons and counters keep working, and lay out each slide right-to-left. */
+html[dir="rtl"] :is(.slider, .slider-buttons) {
+  direction: ltr;
+}
+
+html[dir="rtl"] .slider__slide {
+  direction: rtl;
+}
+
+/* 5. Arrows that mean "go forward" should point left in Urdu. */
+html[dir="rtl"] .icon-arrow {
+  transform: scaleX(-1);
+}
+
+/* 6. Phone numbers, emails, order numbers and codes read left-to-right even
+      inside Urdu text. */
+html[lang="ur"] :is(input[type="email"], input[type="tel"], input[type="password"], .gift-card__number) {
+  direction: ltr;
+  text-align: right;
+}
+
+html[lang="ur"] input[type="email"]::placeholder,
+html[lang="ur"] input[type="tel"]::placeholder {
+  direction: rtl;
+}

@@ -1,0 +1,35 @@
+{%- comment -%}
+  urdu-rtl: Urdu fonts and right-to-left fixes, output only on the Urdu storefront.
+
+  Install (details in docs/rtl.md):
+    1. Upload extras/assets/ur-rtl.css to your theme's assets/ folder.
+    2. Save this file as snippets/urdu-rtl.liquid.
+    3. In layout/theme.liquid, render it after the base.css stylesheet tag:
+         {% render 'urdu-rtl' %}
+
+  Optional self-hosted fonts: upload NotoNastaliqUrdu-Regular.woff2 and
+  NotoNaskhArabic-Regular.woff2 to assets/, then change the next line to true.
+  Without them, visitors see the Urdu fonts installed on their device.
+{%- endcomment -%}
+{%- assign ur_self_hosted_fonts = false -%}
+
+{%- if request.locale.iso_code == 'ur' -%}
+  {%- if ur_self_hosted_fonts -%}
+    <link rel="preload" href="{{ 'NotoNaskhArabic-Regular.woff2' | asset_url }}" as="font" type="font/woff2" crossorigin>
+    <style>
+      @font-face {
+        font-family: "Noto Nastaliq Urdu";
+        src: url("{{ 'NotoNastaliqUrdu-Regular.woff2' | asset_url }}") format("woff2");
+        font-weight: 400;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Noto Naskh Arabic";
+        src: url("{{ 'NotoNaskhArabic-Regular.woff2' | asset_url }}") format("woff2");
+        font-weight: 400;
+        font-display: swap;
+      }
+    </style>
+  {%- endif -%}
+  {{ 'ur-rtl.css' | asset_url | stylesheet_tag }}
+{%- endif -%}
