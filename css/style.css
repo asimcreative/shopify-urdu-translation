@@ -89,8 +89,8 @@ code {
 }
 
 .wrap {
-  width: min(1120px, 100% - 2rem);
-  margin-inline: auto;
+  width: 100%;
+  padding-inline: clamp(16px, 3vw, 48px);
 }
 
 .skip-link {
@@ -192,7 +192,7 @@ code {
 /* ---------- Hero ---------- */
 
 .hero {
-  padding: 3rem 0 1rem;
+  padding-block: 3rem 1rem;
 }
 
 .eyebrow {
@@ -280,6 +280,23 @@ h1 {
   font-size: 0.9rem;
 }
 
+@media (min-width: 1000px) {
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    gap: 0 clamp(2rem, 4vw, 5rem);
+    align-items: center;
+  }
+
+  .hero .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero .notice {
+    grid-column: 1 / -1;
+  }
+}
+
 .notice {
   margin-top: 1rem;
   padding: 0.9rem 1rem;
@@ -292,7 +309,7 @@ h1 {
 /* ---------- Sections ---------- */
 
 .section {
-  padding: 2.5rem 0 1rem;
+  padding-block: 2.5rem 1rem;
 }
 
 .section-head h2 {
@@ -586,6 +603,29 @@ h1 {
   padding-top: 1.25rem;
   border-top: 1px solid var(--store-line);
   max-width: 520px;
+}
+
+@media (min-width: 1400px) {
+  .store-col {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    grid-template-rows: auto 1fr;
+    gap: 0 1.5rem;
+    align-items: start;
+  }
+
+  .store-facets {
+    grid-column: 1 / -1;
+  }
+
+  .store-col .product {
+    max-width: none;
+    margin-top: 0;
+    padding-top: 0;
+    padding-inline-start: 1.5rem;
+    border-top: 0;
+    border-inline-start: 1px solid var(--store-line);
+  }
 }
 
 .product-title {
@@ -944,7 +984,49 @@ textarea {
   unicode-bidi: isolate;
 }
 
-/* ---------- Install + footer ---------- */
+/* ---------- Install, about and FAQ ---------- */
+
+.split {
+  display: grid;
+  gap: 1rem clamp(2rem, 4vw, 5rem);
+}
+
+@media (min-width: 1000px) {
+  .split {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+.about p {
+  margin: 0 0 0.9rem;
+  color: var(--muted);
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  gap: 0.75rem;
+}
+
+.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+}
+
+.faq-item h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+.faq-item p {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* ---------- Footer ---------- */
 
 .steps {
   padding-inline-start: 1.25rem;
