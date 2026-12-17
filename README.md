@@ -1,10 +1,21 @@
 # Shopify Urdu Translation for Dawn Themes (ur.json)
 
-Free **Urdu translation for Shopify's Dawn theme** and Dawn-based Online Store 2.0 themes: a complete `ur.json` storefront locale with all 387 strings in natural, everyday Urdu, plus a right-to-left (RTL) setup for Pakistani stores and a checker that keeps every key, Liquid placeholder, HTML tag and plural form in sync with Dawn's English file.
+Shopify Urdu Translation is a free, open-source **Urdu translation for Shopify's Dawn theme** and Dawn-based Online Store 2.0 themes, for stores selling in Pakistan: a complete `ur.json` storefront locale with all 387 strings in natural, everyday Urdu, plus a right-to-left (RTL) setup and a checker that keeps every key, Liquid placeholder, HTML tag and plural form in sync with Dawn's English file. Built by [Muhammad Asim Saleem](https://www.asimsaleem.dev).
 
 [![CI](https://github.com/asimcreative/shopify-urdu-translation/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/shopify-urdu-translation/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Dawn 16.2.0](https://img.shields.io/badge/Dawn-16.2.0-008060.svg)](source/dawn-keys.json) [![Strings: 387/387](https://img.shields.io/badge/strings-387%2F387-brightgreen.svg)](locales/ur.json) [![Language: Urdu (ur)](https://img.shields.io/badge/language-Urdu%20(ur)-informational.svg)](locales/ur.json) [![Node 20+](https://img.shields.io/badge/node-20%2B-339933.svg)](package.json)
 
 **Live preview:** see the translation in a right-to-left store, check your own file and browse every string at **https://asimcreative.github.io/shopify-urdu-translation/**
+
+**Install with Shopify CLI** (after adding Urdu under **Settings > Languages**), from your theme folder:
+
+```bash
+curl -o locales/ur.json https://raw.githubusercontent.com/asimcreative/shopify-urdu-translation/main/locales/ur.json
+shopify theme push --only locales/ur.json
+```
+
+Then turn on right to left as shown in [Quick start](#quick-start).
+
+[![Shopify Urdu Translation live preview: a Dawn-style store rendered right to left in Urdu with product cards, cart and announcement bar](docs/screenshot.png)](https://asimcreative.github.io/shopify-urdu-translation/)
 
 Dawn ships translations for many languages, but none for Urdu or any other right-to-left language. This repository fills that gap for stores selling in Pakistan: upload one file, add two lines to your theme, and customers see the storefront in Urdu.
 
@@ -152,21 +163,41 @@ Run the test suite with `npm test` (Node 20 or later, no install step).
 
 ## FAQ
 
-**Does Dawn come with Urdu?** No. Dawn's `locales` folder has no Urdu file and no right-to-left language at all, which is why this repository exists.
+### Is this Urdu translation for Shopify free?
 
-**Will it work with Sense, Craft, Refresh, Studio, Origin or my purchased theme?** Shopify's free themes and many paid themes are built on Dawn and share most of its keys. Run the checker with `--source` against your theme's `en.default.json` to see exactly which keys you need to add.
+Yes. The `ur.json` file, the right-to-left stylesheet and snippet, and the checker are free and open source under the MIT licence (see [NOTICE.md](NOTICE.md) for Dawn's licence).
 
-**Will the checkout be in Urdu?** Checkout, Shop Pay and the new customer accounts are rendered by Shopify, not by your theme, so this file does not change them. Their text comes from Shopify's own translations.
+### Does Dawn come with Urdu?
 
-**How do I change a word without editing JSON?** In Shopify admin, open **Online Store > Themes > ... > Edit default theme content**, choose Urdu, and edit any string. Those edits are saved on top of the file.
+No. Dawn's `locales` folder has no Urdu file and no right-to-left language at all, which is why this repository exists.
 
-**Does Urdu need to be my default language?** No. Add Urdu next to English and customers can switch with the language selector. If you make Urdu the default language in **Settings > Languages**, keep `en.default.json` in the theme; it is only used as a fallback.
+### Will it work with Sense, Craft, Refresh, Studio, Origin or my purchased theme?
 
-**Why not Nastaliq everywhere?** Nastaliq is beautiful for headings but hard to read at the small sizes used for prices, buttons and form labels. The RTL stylesheet uses Naskh for body text and Nastaliq for headings; you can swap them in two variables.
+Shopify's free themes and many paid themes are built on Dawn and share most of its keys. Run the checker with `--source` against your theme's `en.default.json` to see exactly which keys you need to add.
 
-**Is Roman Urdu included?** No. Shopify has no separate Roman Urdu language, so Roman Urdu text would have to replace your English file. This repository covers Urdu script only.
+### Will the checkout be in Urdu?
 
-**Are the translations reviewed?** Every string was written by hand for a shopping context and checked automatically for structure and script errors. If a phrase sounds off for your audience, please open an issue or a pull request.
+Checkout, Shop Pay and the new customer accounts are rendered by Shopify, not by your theme, so this file does not change them. Their text comes from Shopify's own translations.
+
+### How do I change a word without editing JSON?
+
+In Shopify admin, open **Online Store > Themes > ... > Edit default theme content**, choose Urdu, and edit any string. Those edits are saved on top of the file.
+
+### Does Urdu need to be my default language?
+
+No. Add Urdu next to English and customers can switch with the language selector. If you make Urdu the default language in **Settings > Languages**, keep `en.default.json` in the theme; it is only used as a fallback.
+
+### Why not Nastaliq everywhere?
+
+Nastaliq is beautiful for headings but hard to read at the small sizes used for prices, buttons and form labels. The RTL stylesheet uses Naskh for body text and Nastaliq for headings; you can swap them in two variables.
+
+### Is Roman Urdu included?
+
+No. Shopify has no separate Roman Urdu language, so Roman Urdu text would have to replace your English file. This repository covers Urdu script only.
+
+### Are the translations reviewed?
+
+Every string was written by hand for a shopping context and checked automatically for structure and script errors. If a phrase sounds off for your audience, please open an issue or a pull request.
 
 ## Contributing
 
