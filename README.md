@@ -2,11 +2,11 @@
 
 Free **Urdu translation for Shopify's Dawn theme** and Dawn-based Online Store 2.0 themes: a complete `ur.json` storefront locale with all 387 strings in natural, everyday Urdu, plus a right-to-left (RTL) setup for Pakistani stores and a checker that keeps every key, Liquid placeholder, HTML tag and plural form in sync with Dawn's English file.
 
+[![CI](https://github.com/asimcreative/shopify-urdu-translation/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/shopify-urdu-translation/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Dawn 16.2.0](https://img.shields.io/badge/Dawn-16.2.0-008060.svg)](source/dawn-keys.json)
 [![Strings: 387/387](https://img.shields.io/badge/strings-387%2F387-brightgreen.svg)](locales/ur.json)
 [![Language: Urdu (ur)](https://img.shields.io/badge/language-Urdu%20(ur)-informational.svg)](locales/ur.json)
-[![Tests: node --test](https://img.shields.io/badge/tests-node%20--test-success.svg)](test)
 [![Node 20+](https://img.shields.io/badge/node-20%2B-339933.svg)](package.json)
 
 **Live preview:** see the translation in a right-to-left store, check your own file and browse every string at **https://asimcreative.github.io/shopify-urdu-translation/**
