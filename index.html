@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Urdu Translation for Shopify Dawn Themes: free ur.json storefront locale</title>
-  <meta name="description" content="Free Urdu (ur) storefront translation for Shopify Dawn and Dawn-based themes. Preview every string in a right-to-left store, check your own ur.json for missing keys, placeholders and plural forms, and download the file.">
+  <title>Urdu Translation for Shopify Dawn Themes: free ur.json</title>
+  <meta name="description" content="Free Urdu (ur.json) storefront translation for Shopify Dawn themes: all 387 strings, a right-to-left store preview and a checker for your own locale file.">
   <meta name="author" content="Muhammad Asim Saleem">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f7faf8" media="(prefers-color-scheme: light)">
@@ -15,11 +15,99 @@
   <meta property="og:title" content="Urdu translation for Shopify Dawn themes (ur.json)">
   <meta property="og:description" content="All 387 Dawn storefront strings in natural Urdu, with a right-to-left preview and a checker for keys, placeholders and plural forms. Free and open source.">
   <meta property="og:url" content="https://asimcreative.github.io/shopify-urdu-translation/">
+  <meta property="og:image" content="https://asimcreative.github.io/shopify-urdu-translation/docs/screenshot.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="Shopify Urdu Translation page with the locale summary and a Dawn-style store rendered right to left in Urdu">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ur_PK">
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Urdu translation for Shopify Dawn themes">
   <meta name="twitter:description" content="Dawn's storefront strings in Urdu, an RTL preview and a locale checker. Free ur.json download.">
+  <meta name="twitter:image" content="https://asimcreative.github.io/shopify-urdu-translation/docs/screenshot.png">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Shopify Urdu Translation for Dawn Themes",
+          "description": "Urdu (ur) storefront locale for Shopify Dawn and Dawn-based Online Store 2.0 themes: all 387 strings, a right-to-left stylesheet and snippet, and a checker for keys, Liquid placeholders, HTML tags and plural forms.",
+          "url": "https://asimcreative.github.io/shopify-urdu-translation/",
+          "image": "https://asimcreative.github.io/shopify-urdu-translation/docs/screenshot.png",
+          "codeRepository": "https://github.com/asimcreative/shopify-urdu-translation",
+          "programmingLanguage": [
+            "JSON",
+            "Liquid",
+            "CSS",
+            "JavaScript"
+          ],
+          "runtimePlatform": "Shopify Online Store 2.0",
+          "inLanguage": [
+            "en",
+            "ur"
+          ],
+          "license": "https://opensource.org/licenses/MIT",
+          "isAccessibleForFree": true,
+          "keywords": "Shopify Urdu translation, Dawn theme, ur.json, RTL, Pakistan",
+          "author": {
+            "@type": "Person",
+            "name": "Muhammad Asim Saleem",
+            "url": "https://www.asimsaleem.dev",
+            "sameAs": [
+              "https://github.com/asimcreative",
+              "https://www.linkedin.com/in/asimcreative"
+            ]
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Is this Urdu translation for Shopify free?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The ur.json file, the right-to-left stylesheet and snippet, and the checker are free and open source under the MIT licence."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Dawn come with Urdu?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Dawn's locales folder has no Urdu file and no right-to-left language at all, which is why this translation exists."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will it work with Sense, Craft, Refresh, Studio, Origin or my purchased theme?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Shopify's free themes and many paid themes are built on Dawn and share most of its keys. Run the checker against your theme's en.default.json to see exactly which keys you need to add."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will the checkout be in Urdu?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Checkout, Shop Pay and the new customer accounts are rendered by Shopify, not by your theme, so this file does not change them. Their text comes from Shopify's own translations."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I change a word without editing JSON?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "In Shopify admin, open Online Store > Themes > Edit default theme content, choose Urdu and edit any string. Those edits are saved on top of the file."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
   <script>
@@ -58,17 +146,19 @@
 
   <main id="main">
     <section class="hero wrap">
-      <p class="eyebrow">Shopify &middot; Dawn &middot; Online Store 2.0</p>
-      <h1>Urdu translation for Shopify Dawn themes</h1>
-      <p class="lead">
-        A complete Urdu (<code>ur</code>) storefront locale for Dawn and Dawn-based themes: all
-        <strong data-stat="keys">387</strong> strings in natural, everyday Urdu, with every key, Liquid
-        placeholder, HTML tag and plural form matching Dawn's English file. Preview it in a right-to-left
-        store below, or check your own <code>ur.json</code>.
-      </p>
-      <div class="hero-actions">
-        <a class="button button-primary" href="locales/ur.json" download="ur.json">Download ur.json</a>
-        <a class="button" href="https://github.com/asimcreative/shopify-urdu-translation">View on GitHub</a>
+      <div class="hero-copy">
+        <p class="eyebrow">Shopify &middot; Dawn &middot; Online Store 2.0</p>
+        <h1>Urdu translation for Shopify Dawn themes</h1>
+        <p class="lead">
+          A complete Urdu (<code>ur</code>) storefront locale for Dawn and Dawn-based themes: all
+          <strong data-stat="keys">387</strong> strings in natural, everyday Urdu, with every key, Liquid
+          placeholder, HTML tag and plural form matching Dawn's English file. Preview it in a right-to-left
+          store below, or check your own <code>ur.json</code>.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="locales/ur.json" download="ur.json">Download ur.json</a>
+          <a class="button" href="https://github.com/asimcreative/shopify-urdu-translation">View on GitHub</a>
+        </div>
       </div>
       <ul class="stats" aria-label="Locale summary">
         <li><strong data-stat="keys">387</strong><span>strings</span></li>
@@ -269,15 +359,52 @@
       </div>
     </section>
 
-    <section class="section wrap" id="install" aria-labelledby="install-title">
+    <div class="section wrap split">
+      <section id="install" aria-labelledby="install-title">
+        <div class="section-head">
+          <h2 id="install-title">Install in three steps</h2>
+        </div>
+        <ol class="steps">
+          <li><strong>Add Urdu</strong> in Shopify admin under <em>Settings &rarr; Languages</em> and publish it for your market.</li>
+          <li><strong>Upload ur.json:</strong> on a duplicate theme choose <em>Edit code &rarr; locales &rarr; Add a new locale &rarr; Urdu</em>, paste the file and save. With Shopify CLI: <code>shopify theme push --only locales/ur.json</code>.</li>
+          <li><strong>Turn on right to left:</strong> add <code>dir="rtl"</code> for Urdu on the <code>&lt;html&gt;</code> tag and render the included <code>urdu-rtl</code> snippet. See the <a href="https://github.com/asimcreative/shopify-urdu-translation/blob/main/docs/rtl.md">RTL guide</a>.</li>
+        </ol>
+      </section>
+      <section class="about" aria-labelledby="about-title">
+        <div class="section-head">
+          <h2 id="about-title">About this translation</h2>
+        </div>
+        <p>Shopify Urdu Translation is a free, open-source Urdu (<code>ur</code>) storefront locale for Dawn and Dawn-based Online Store 2.0 themes, made for stores selling in Pakistan. It covers all <strong data-stat="keys">387</strong> storefront strings of Dawn and comes with a right-to-left stylesheet, a snippet that loads it only for Urdu, and a checker that compares any <code>ur.json</code> with Dawn's keys, placeholders, HTML tags and plural forms.</p>
+        <p>Built by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. Read the <a href="https://github.com/asimcreative/shopify-urdu-translation/blob/main/docs/glossary.md">style guide and glossary</a> for the wording rules.</p>
+      </section>
+    </div>
+
+    <section class="section wrap" id="faq" aria-labelledby="faq-title">
       <div class="section-head">
-        <h2 id="install-title">Install in three steps</h2>
+        <h2 id="faq-title">Frequently asked questions</h2>
       </div>
-      <ol class="steps">
-        <li><strong>Add Urdu</strong> in Shopify admin under <em>Settings &rarr; Languages</em> and publish it for your market.</li>
-        <li><strong>Upload ur.json:</strong> on a duplicate theme choose <em>Edit code &rarr; locales &rarr; Add a new locale &rarr; Urdu</em>, paste the file and save. With Shopify CLI: <code>shopify theme push --only locales/ur.json</code>.</li>
-        <li><strong>Turn on right to left:</strong> add <code>dir="rtl"</code> for Urdu on the <code>&lt;html&gt;</code> tag and render the included <code>urdu-rtl</code> snippet. See the <a href="https://github.com/asimcreative/shopify-urdu-translation/blob/main/docs/rtl.md">RTL guide</a>.</li>
-      </ol>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h3>Is this Urdu translation for Shopify free?</h3>
+          <p>Yes. The <code>ur.json</code> file, the right-to-left stylesheet and snippet, and the checker are free and open source under the MIT licence.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Does Dawn come with Urdu?</h3>
+          <p>No. Dawn's <code>locales</code> folder has no Urdu file and no right-to-left language at all, which is why this translation exists.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Will it work with Sense, Craft, Refresh, Studio, Origin or my purchased theme?</h3>
+          <p>Shopify's free themes and many paid themes are built on Dawn and share most of its keys. Run the checker against your theme's <code>en.default.json</code> to see exactly which keys you need to add.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Will the checkout be in Urdu?</h3>
+          <p>Checkout, Shop Pay and the new customer accounts are rendered by Shopify, not by your theme, so this file does not change them. Their text comes from Shopify's own translations.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How do I change a word without editing JSON?</h3>
+          <p>In Shopify admin, open Online Store &gt; Themes &gt; Edit default theme content, choose Urdu and edit any string. Those edits are saved on top of the file.</p>
+        </div>
+      </div>
     </section>
   </main>
 
