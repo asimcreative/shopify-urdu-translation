@@ -1,14 +1,8 @@
 # Notice
 
-`locales/ur.json` is an Urdu translation of the storefront strings in the
-English locale file (`locales/en.default.json`) of **Dawn**, Shopify's
-reference Online Store 2.0 theme: https://github.com/Shopify/dawn
+`locales/ur.json` is an Urdu translation of the storefront strings in the English locale file (`locales/en.default.json`) of **Dawn**, Shopify's reference Online Store 2.0 theme: https://github.com/Shopify/dawn
 
-The translation follows Dawn's key structure and keeps Dawn's Liquid
-placeholders and HTML markup, so it is meant to be used in Dawn and in themes
-that are based on Dawn. The file `source/dawn-keys.json` lists those keys,
-placeholders, HTML tags and plural forms. It does not contain Dawn's English
-text, and no Dawn files are included in this repository.
+The translation follows Dawn's key structure and keeps Dawn's Liquid placeholders and HTML markup, so it is meant to be used in Dawn and in themes that are based on Dawn. The file `source/dawn-keys.json` lists those keys, placeholders, HTML tags and plural forms. It does not contain Dawn's English text, and no Dawn files are included in this repository.
 
 Dawn is distributed under the following license:
 
@@ -24,8 +18,6 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-Shopify and Dawn are trademarks of Shopify Inc. This project is not affiliated
-with or endorsed by Shopify.
+Shopify and Dawn are trademarks of Shopify Inc. This project is not affiliated with or endorsed by Shopify.
 
-Everything else in this repository (the checker, scripts, tests, docs and
-preview page) is released under the MIT License in [LICENSE](LICENSE).
+Everything else in this repository (the checker, scripts, tests, docs and preview page) is released under the MIT License in [LICENSE](LICENSE).
