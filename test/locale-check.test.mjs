@@ -91,6 +91,17 @@ test('plural forms the language does not use are rejected, an explicit zero is a
   assert.deepEqual(report.errors.map((e) => `${e.key}:${e.code}`), ['cart.count.few:plural']);
 });
 
+test('an optional zero form is checked but does not push translated above expected', () => {
+  const ur = load('ur.sample.json');
+  ur.cart.count.zero = 'کوئی آئٹم نہیں {{ count }}';
+  const report = checkLocale(ur, manifest);
+  assert.deepEqual(report.errors, []);
+  assert.equal(report.stats.translated, 6);
+  assert.equal(report.stats.expected, 6);
+  ur.cart.count.zero = 'کوئی آئٹم نہیں';
+  assert.deepEqual(codes(checkLocale(ur, manifest), 'cart.count.zero'), ['placeholder']);
+});
+
 test('a pluralized key written as a plain string is an error', () => {
   const ur = load('ur.sample.json');
   ur.cart.count = '{{ count }} آئٹمز';
