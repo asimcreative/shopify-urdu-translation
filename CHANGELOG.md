@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Fixed
+
+- `scripts/check.mjs`: an optional plural form that the source does not have (an explicit `zero` in Urdu) was counted as an extra translated string, so the summary could show more strings translated than expected. It is still checked, but no longer counted.
+
 ## 1.0.0 - 2026-12-16
 
 ### Added
