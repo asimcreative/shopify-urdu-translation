@@ -9,6 +9,10 @@ All notable changes to this project are documented in this file. The format is b
 - `scripts/check.mjs`: an optional plural form that the source does not have (an explicit `zero` in Urdu) was counted as an extra translated string, so the summary could show more strings translated than expected. It is still checked, but no longer counted.
 - Theme files that Shopify itself writes were rejected as invalid JSON by `scripts/check.mjs --source`, `scripts/build-manifest.mjs` and the checker on the preview page: the admin language editor puts a comment block ("The contents of this file are auto-generated") before the JSON, and Horizon's `en.default.json` also has `//` comments and trailing commas. All of these are now accepted.
 
+### Added
+
+- The checker reports Arabic presentation forms (`U+FB50` to `U+FEFC`): letter shapes that are left behind when Urdu text is copied from a PDF or a design file. They look right but do not match when a customer searches, and passed the check before. The message shows the same text in normal Urdu letters.
+
 ## 1.0.0 - 2026-12-16
 
 ### Added
