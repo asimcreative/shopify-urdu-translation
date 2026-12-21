@@ -1,6 +1,6 @@
 {
   "name": "shopify-urdu-translation",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Urdu (ur) storefront translation for Shopify Dawn and Dawn-based Online Store 2.0 themes, with a checker that keeps keys, placeholders and plural forms in sync with the English source.",
   "type": "module",
   "private": true,
