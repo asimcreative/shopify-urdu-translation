@@ -20,6 +20,17 @@ test('Arabic lookalike letters are reported', () => {
   assert.deepEqual(codes(`صفح${arabicHeh}`), ['arabic-letter']);
 });
 
+test('letter shapes copied from a PDF are reported with their normal letters', () => {
+  // U+FB90 is kaf in its initial shape, U+FE8E final alef, U+FEAD isolated reh.
+  const problems = check('\u{FB90}\u{FE8E}\u{FEAD}ٹ خالی ہے');
+  assert.deepEqual(problems.map((p) => p.code), ['presentation-form']);
+  assert.ok(problems[0].message.endsWith('\u{FB90}\u{FE8E}\u{FEAD} \u{2192} \u{06A9}\u{0627}\u{0631}'));
+  // The suggestion uses Urdu yeh, not the Arabic yeh that NFKC gives.
+  assert.ok(check('\u{FEF1}')[0].message.endsWith('\u{06CC}'));
+  // Symbols that have no other spelling are fine.
+  assert.deepEqual(codes('محمد \u{FDFA}'), []);
+});
+
 test('Eastern Arabic and Urdu digits are reported', () => {
   assert.deepEqual(codes('صفحہ \u{06F1}'), ['digits']);
   assert.deepEqual(codes('صفحہ \u{0661}'), ['digits']);

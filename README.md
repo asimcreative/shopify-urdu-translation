@@ -153,6 +153,7 @@ Dawn's files are never committed here. The manifest stores only key names, place
 | Plural groups have Urdu's CLDR forms `one` and `other` (an explicit `zero` is allowed; `two`, `few`, `many` are not) | error |
 | No empty values, no leading, trailing or double spaces, only string values | error |
 | No Arabic lookalike letters (ي ى ك ه) | error |
+| No letter shapes left over from a PDF or design file (`U+FB50` to `U+FEFC`); the message shows the normal letters | error |
 | No Urdu or Arabic-Indic digits (Shopify prints numbers as 0-9) | error |
 | No untranslated Latin words outside [`config/latin-allowlist.json`](config/latin-allowlist.json) | error |
 | Urdu punctuation after Urdu text (۔ ؟ ،) | error |
