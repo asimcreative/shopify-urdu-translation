@@ -7,6 +7,7 @@ All notable changes to this project are documented in this file. The format is b
 ### Fixed
 
 - `scripts/check.mjs`: an optional plural form that the source does not have (an explicit `zero` in Urdu) was counted as an extra translated string, so the summary could show more strings translated than expected. It is still checked, but no longer counted.
+- Theme files that Shopify itself writes were rejected as invalid JSON by `scripts/check.mjs --source`, `scripts/build-manifest.mjs` and the checker on the preview page: the admin language editor puts a comment block ("The contents of this file are auto-generated") before the JSON, and Horizon's `en.default.json` also has `//` comments and trailing commas. All of these are now accepted.
 
 ## 1.0.0 - 2026-12-16
 

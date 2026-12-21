@@ -10,6 +10,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
+import { parseLocaleText } from '../lib/locale-check.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const { values } = parseArgs({
@@ -29,7 +30,7 @@ async function get(url) {
 
 try {
   const locale = await get(`${base}/locales/en.default.json`);
-  JSON.parse(locale);
+  parseLocaleText(locale);
   let version = 'unknown';
   try {
     const schema = JSON.parse(await get(`${base}/config/settings_schema.json`));
