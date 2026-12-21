@@ -8,6 +8,7 @@ import {
   htmlTags,
   isPluralGroup,
   missingFromSource,
+  parseLocaleText,
   placeholders,
   pluralCategoriesFor,
   brokenPlaceholders,
@@ -142,4 +143,18 @@ test('missingFromSource returns the English text of untranslated keys', () => {
   const ur = load('ur.sample.json');
   delete ur.cart.empty;
   assert.deepEqual(missingFromSource(ur, en), { cart: { empty: 'Your cart is empty' } });
+});
+
+test('comments and trailing commas in theme files are accepted', () => {
+  const header = '/*\n * IMPORTANT: The contents of this file are "auto-generated".\n */\n';
+  assert.deepEqual(parseLocaleText(`${header}{ "general": { "search": "/* kept */ a, } \\" , ]", }, }`), {
+    general: { search: '/* kept */ a, } " , ]' },
+  });
+  assert.deepEqual(parseLocaleText('{\n  // for screen readers, "main"\n  "a": "https://b", // last\n}'), { a: 'https://b' });
+});
+
+test('locale text with a real syntax error still fails', () => {
+  assert.throws(() => parseLocaleText('{ "a": }'), SyntaxError);
+  assert.throws(() => parseLocaleText('{ "a": "b",, }'), SyntaxError);
+  assert.throws(() => parseLocaleText('{ "a": "b" "c": "d" }'), SyntaxError);
 });

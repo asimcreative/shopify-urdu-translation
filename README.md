@@ -113,7 +113,7 @@ Checking locales/ur.json against path/to/your-theme/locales/en.default.json
 Missing keys written to missing.json
 ```
 
-`missing.json` holds the English text of each missing key in the same nested structure. Translate those values (the [glossary](docs/glossary.md) keeps the wording consistent), merge them into `ur.json` and run the check again until it reports 0 errors.
+`missing.json` holds the English text of each missing key in the same nested structure. Translate those values (the [glossary](docs/glossary.md) keeps the wording consistent), merge them into `ur.json` and run the check again until it reports 0 errors. Theme files with Shopify's comment block ("The contents of this file are auto-generated"), `//` comments or trailing commas can be used as they are.
 
 Other options:
 

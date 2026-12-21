@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -36,6 +36,19 @@ test('--missing-out writes the untranslated keys in English', () => {
     run('--target', fixture('ur.broken.json'), '--source', fixture('en.sample.json'), '--missing-out', out);
     const todo = JSON.parse(readFileSync(out, 'utf8'));
     assert.deepEqual(todo, { cart: { count: { one: '{{ count }} item' }, empty: 'Your cart is empty' } });
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("--source accepts a theme file with Shopify's auto-generated comment header", () => {
+  const dir = mkdtempSync(path.join(tmpdir(), 'ur-check-'));
+  try {
+    const source = path.join(dir, 'en.default.json');
+    const header = '/*\n * IMPORTANT: The contents of this file are auto-generated.\n */\n';
+    writeFileSync(source, header + readFileSync(fixture('en.sample.json'), 'utf8'));
+    const result = run('--target', fixture('ur.sample.json'), '--source', source);
+    assert.equal(result.status, 0, result.stdout + result.stderr);
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }

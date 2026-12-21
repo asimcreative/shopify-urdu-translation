@@ -9,7 +9,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
-import { buildManifest } from '../lib/locale-check.mjs';
+import { buildManifest, parseLocaleText } from '../lib/locale-check.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -23,7 +23,7 @@ const { values, positionals } = parseArgs({
 });
 
 const input = positionals[0] || path.join(root, '.cache', 'en.default.json');
-const source = JSON.parse((await readFile(input, 'utf8')).replace(/^﻿/, ''));
+const source = parseLocaleText((await readFile(input, 'utf8')).replace(/^﻿/, ''));
 
 const meta = {
   theme: 'Dawn',

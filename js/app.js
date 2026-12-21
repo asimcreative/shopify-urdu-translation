@@ -1,7 +1,7 @@
 // Preview page: renders a Dawn-style storefront from locales/ur.json, checks
 // pasted locale files with the same checker as `npm test`, and lists every
 // string. No dependencies, nothing leaves the browser.
-import { checkLocale, flatten, getPath } from '../lib/locale-check.mjs';
+import { checkLocale, flatten, getPath, parseLocaleText } from '../lib/locale-check.mjs';
 import { urduScriptCheck } from '../lib/urdu-script.mjs';
 
 const $ = (selector, root = document) => root.querySelector(selector);
@@ -160,7 +160,7 @@ function applyFilter() {
 
 function parseJson(text) {
   try {
-    return { value: JSON.parse(text.replace(/^\u{FEFF}/u, '')) };
+    return { value: parseLocaleText(text.replace(/^\u{FEFF}/u, '')) };
   } catch (error) {
     return { error: error.message };
   }

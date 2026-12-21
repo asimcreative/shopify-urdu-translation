@@ -10,7 +10,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
-import { buildManifest, checkLocale, missingFromSource } from '../lib/locale-check.mjs';
+import { buildManifest, checkLocale, missingFromSource, parseLocaleText } from '../lib/locale-check.mjs';
 import { urduScriptCheck } from '../lib/urdu-script.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -45,7 +45,7 @@ const readJson = async (file) => {
   const text = await readFile(file, 'utf8');
   if (text.charCodeAt(0) === 0xfeff) throw new Error(`${file} starts with a byte order mark; save it as UTF-8 without BOM`);
   try {
-    return JSON.parse(text);
+    return parseLocaleText(text);
   } catch (error) {
     throw new Error(`${file} is not valid JSON: ${error.message}`);
   }
