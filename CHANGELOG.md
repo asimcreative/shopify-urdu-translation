@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Fixed
+
+- The checker reported HTML entities such as `&nbsp;` or `&amp;` in `_html` strings as untranslated Latin text ("nbsp", "amp"). They are now ignored in those keys. In other keys Shopify escapes them, so they are still reported.
+
 ## 1.1.0 - 2026-12-21
 
 ### Fixed

@@ -48,6 +48,16 @@ test('placeholders and HTML attributes are not treated as untranslated text', ()
   assert.deepEqual(codes('<a href="{{ link }}" class="link underlined-link">لاگ ان کریں</a>۔'), []);
 });
 
+test('HTML entities in _html strings are not untranslated text', () => {
+  const value = 'ٹیکس&nbsp;اور &amp; شپنگ &#x200F;';
+  assert.deepEqual(check(value, 'cart.note_html'), []);
+  assert.deepEqual(check(value, 'cart.items_html.other'), []);
+  // Shopify escapes other keys, so there the entity shows up on screen as typed.
+  assert.match(check(value, 'cart.note')[0].message, /nbsp, amp/);
+  // A bare "&" hides nothing.
+  assert.deepEqual(check('A&B', 'cart.note_html').map((p) => p.code), ['latin']);
+});
+
 test('ASCII punctuation after Urdu text is reported', () => {
   assert.deepEqual(codes('آپ کی کارٹ خالی ہے.'), ['punctuation']);
   assert.deepEqual(codes('پاس ورڈ بھول گئے?'), ['punctuation']);
